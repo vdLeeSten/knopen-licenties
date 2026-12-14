@@ -1,14 +1,14 @@
 {
  "data": {
   "versie": 1,
-  "uitgegeven": "2026-11-27T09:18:49Z",
+  "uitgegeven": "2026-12-14T14:23:29Z",
   "uit": false,
   "bericht": "",
   "update": {
-   "versie": "1.0.9",
-   "url": "https://github.com/vdLeeSten/knopen-licenties/releases/download/v1.0.9/RTFtoIDEA-Setup-1.0.9.exe",
-   "sha256": "c3144a147eae5759b5ae3c6173dea696182bbbd81f228a6044938de4afa04988",
-   "notities": "Nieuw: waarschuwing voor knopen waar de krachten of momenten uit het rapport niet in evenwicht zijn \u00b7 Instellingen toont welke IDEA StatiCa-versie RTFtoIDEA gebruikt, met een waarschuwing als die niet past \u00b7 Nieuwe knoppenbalk bovenin, ingedeeld in g"
+   "versie": "1.1.0",
+   "url": "https://github.com/vdLeeSten/knopen-licenties/releases/download/v1.1.0/RTFtoIDEA-Setup-1.1.0.exe",
+   "sha256": "2f8c4ce034d466f6d9df39ea85d0733e78005216c630acab09c2a1490bad4c1d",
+   "notities": "Nieuw: open het opgeslagen Diamonds-model (.bsf) direct, zonder RTF-rapport. Reken het model door en sla het op \u00b7 \"Bijwerken met RTF\" heet nu \"Bijwerken\" en werkt met een .bsf of .rtf"
   },
   "licenties": {
    "88f5b3d8991b19a9e85ad5e3491a714855d85b85ca883a97602a8b01c4300a61": {
@@ -21,5 +21,5 @@
    }
   }
  },
- "sig": "90f05d0f2e87cf9ff588d94df6a851ff5e2c83444c2ca484b4ad80fd46903b6729e59eb9b59e72a3e4f916770d4d2d53f323aeabf1ef7f15dc6bd9a68c578603"
+ "sig": "acc48f136015129c693f6b4a784b341267b74695961ffffe4b760de881a583865fc3c17af7d090bd8ea6d74b7227b66a4ebca4fd76a41bcc306578991f99380d"
 }
